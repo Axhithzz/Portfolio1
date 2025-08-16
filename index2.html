@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ashith Julian · Portfolio</title>
+  <meta name="description" content="Portfolio website for Ashith Julian" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --bg-2:#0f1522;
+      --ink:#e6e6f0;
+      --muted:#a9afc3;
+      --brand:#7c5cff;
+      --brand-2:#00d1ff;
+      --ok:#00d18f;
+      --danger:#ff6370;
+      --card:#0c1220cc;
+      --border:#1c2336;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1200px 800px at 80% -10%,rgba(124,92,255,.15),transparent 60%),radial-gradient(900px 600px at -10% 20%,rgba(0,209,255,.12),transparent 60%),var(--bg);color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+    a{color:var(--brand)}
+    img{max-width:100%;display:block}
+    .container{max-width:var(--maxw);margin-inline:auto;padding:28px}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(to bottom,rgba(11,15,23,.9),rgba(11,15,23,.6));backdrop-filter:saturate(120%) blur(8px);border-bottom:1px solid var(--border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+    .logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:var(--shadow);font-weight:800}
+    .logo span{font-family:"JetBrains Mono",monospace;color:#020409}
+    .nav a.btn{padding:10px 16px;border:1px solid var(--border);border-radius:999px;text-decoration:none;color:var(--ink);transition:.2s ease;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0));}
+    .nav a.btn:hover{transform:translateY(-1px);border-color:transparent;box-shadow:0 6px 20px rgba(124,92,255,.3);background:linear-gradient(135deg,rgba(124,92,255,.18),rgba(0,209,255,.12))}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:40px 0}
+    .badge{display:inline-grid;grid-auto-flow:column;gap:10px;align-items:center;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:12px;color:var(--muted)}
+    .badge .dot{width:8px;height:8px;border-radius:999px;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+    h1{font-size:clamp(32px,5vw,56px);line-height:1.1;margin:14px 0 12px}
+    .lead{font-size:clamp(15px,1.9vw,18px);color:var(--muted)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .cta .primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#020409;border:none}
+    .btn{padding:12px 18px;border-radius:12px;border:1px solid var(--border);background:var(--bg-2);color:var(--ink);text-decoration:none;display:inline-flex;gap:10px;align-items:center;transition:.2s}
+    .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .tag{padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-size:12px;color:var(--muted)}
+    section{padding:30px 0}
+    h2{font-size:clamp(22px,3.5vw,30px);margin:0 0 14px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:14px}
+    .section-head p{color:var(--muted);margin:0}
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .skill{padding:18px}
+    .skill h3{margin:0 0 6px;font-size:16px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    footer{border-top:1px solid var(--border);padding:26px 0;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="logo" aria-hidden="true"><span>AJ</span></div>
+        <strong>Ashith Julian</strong>
+      </a>
+      <nav style="display:flex;gap:8px;align-items:center">
+        <a class="btn" href="#skills">Skills</a>
+        <a class="btn" href="#certification">Certification</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#experience">Experience</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge"><span class="dot"></span> Student · Velammal Institute Of Technology</span>
+        <h1>Hi, I'm <span style="background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">Ashith Julian LR</span></h1>
+        <p class="lead">Mindfully building skills in Linux, DSA & Cloud · Aspiring DevOps Engineer</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <a class="btn" target="_blank" href="https://www.linkedin.com/in/ashith-julian-lr-a0113a333">LinkedIn</a>
+        </div>
+      </div>
+      <div class="card" style="padding:22px;display:grid;place-items:center;text-align:center">
+        <div style="width:140px;height:140px;border-radius:24px;background:linear-gradient(135deg,rgba(124,92,255,.7),rgba(0,209,255,.7));display:grid;place-items:center;box-shadow:var(--shadow);border:1px solid var(--border)">
+          <span style="font-size:48px;font-weight:800;color:#020409">AJ</span>
+        </div>
+        <p class="note" style="margin-top:10px">(Photo placeholder)</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <h2>Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="card skill">
+          <h3>Programming</h3>
+          <div class="tags">
+            <span class="tag">Java (Beginner)</span>
+            <span class="tag">DSA</span>
+          </div>
+        </div>
+        <div class="card skill">
+          <h3>Systems & Cloud</h3>
+          <div class="tags">
+            <span class="tag">Linux</span>
+            <span class="tag">Cloud Basics</span>
+            <span class="tag">Hosting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certification">
+      <div class="section-head">
+        <h2>Certification</h2>
+      </div>
+      <div class="card" style="padding:18px">
+        <p>📜 <strong>RedHat RHCSA Linux User</strong></p>
+        <p>Certification ID: <strong>250-112-463</strong></p>
+        <p>🔗 Verified Credential: <a href="https://lnkd.in/gqppMKS7" target="_blank">View Certificate</a></p>
+        <img src="https://images.credly.com/size/340x340/images/62b0c0f0-1c03-4d44-bbe4-1b9866e8a831/RHCSA_badge.png" alt="RHCSA Badge" width="140">
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>No projects yet — coming soon.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <h2>Work Experience</h2>
+        <p>Currently none.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+      </div>
+      <div class="card" style="padding:18px">
+        <p>📞 Phone: <a href="tel:+918778460062">+91 8778460062</a></p>
+        <p>📧 Email: <a href="mailto:ashithaj4321@gmail.com">ashithaj4321@gmail.com</a></p>
+        <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/ashith-julian-lr-a0113a333" target="_blank">ashith-julian-lr</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Ashith Julian LR · Built with HTML & CSS</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
